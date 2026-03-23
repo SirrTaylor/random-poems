@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Moment for You</title>
+    <style>
+        /* Soft Beige Color Scheme */
+        body {
+            background-color: #f5f5dc; /* Classic Beige */
+            color: #5d5b51; /* Soft Charcoal for readability */
+            font-family: 'Georgia', serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .container {
+            background-color: #faf9f6; /* Off-white linen */
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            max-width: 80%;
+            border: 1px solid #e2e2d0;
+        }
+
+        #poem-display {
+            font-size: 1.5rem;
+            line-height: 1.6;
+            font-style: italic;
+            white-space: pre-line; /* Keeps the poem line breaks */
+        }
+
+        .decoration {
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+            color: #b5ad93;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="decoration">✦</div>
+        <div id="poem-display">Gathering a kind word...</div>
+    </div>
+    <script>
+    // A random sample of 9 complimentary poems
+    const poems = [
+        "Your presence is a steady light,\nTurning the day from gray to bright.",
+        "In every thought and every deed,\nYou plant a kind and gentle seed.",
+        "The world is softer for your grace,\nA quiet warmth in every space.",
+        "You carry strength within your soul,\nA quiet heart that makes things whole.",
+        "A mind that shines, a spirit free,\nYou are the best you can possibly be.",
+        "Like morning dew on summer grass,\nYou bring a glow to all who pass.",
+        "In every storm, you find your way,\nA quiet strength for every day.",
+        "No two paths are quite the same,\nYou bring a spark that has no name.",
+        "A heart that listens, eyes that see,\nThe beauty in what's meant to be."
+    ];
+
+    // Function to pick a random poem
+    function displayRandomPoem() {
+        const randomIndex = Math.floor(Math.random() * poems.length);
+        document.getElementById('poem-display').innerText = poems[randomIndex];
+    }
+
+    // Run the function when the page loads
+    window.onload = displayRandomPoem;
+</script>
+</body>
+</html>
